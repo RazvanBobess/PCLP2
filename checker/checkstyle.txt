@@ -1,0 +1,3 @@
+./src/tasks.c:17: CHECK:LONG_LINE: line length of 89 exceeds 80 columns
+./src/functional.c:11: WARNING:SUSPECT_CODE_INDENT: suspect code indent for conditional statements (4, 4)
+./src/functional.c:170: CHECK:LONG_LINE: line length of 88 exceeds 80 columns
